@@ -1,0 +1,13 @@
+﻿Validation Check,Passed
+PDF exists,True
+PDF is non-empty,True
+PDF is readable,True
+All pages contain text,True
+All eight sections present,True
+All six findings documented,True
+All five recommendations documented,True
+All five comparative stocks present,True
+Dataset record count documented,True
+Automated validation count documented,True
+Manual validation count documented,True
+Historical return limitations documented,True

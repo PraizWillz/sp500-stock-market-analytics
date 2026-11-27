@@ -1,0 +1,29 @@
+﻿Test ID,Validation Section,Calculation,Expected Value,Calculated Value,Absolute Difference,Passed,Status
+VAL-001,Feature Engineering,Daily Price Change,0.7100000000000009,0.7100000000000009,0.0,True,PASS
+VAL-002,Feature Engineering,Daily Percentage Return,1.2631204412026344,1.2631204412026344,0.0,True,PASS
+VAL-003,Feature Engineering,Daily Trading Range,0.9500000000000028,0.9500000000000028,0.0,True,PASS
+VAL-004,Feature Engineering,20-Observation Moving Average,58.7995,58.7995,0.0,True,PASS
+VAL-005,Feature Engineering,50-Observation Moving Average,57.9758,57.9758,0.0,True,PASS
+VAL-006,Historical Percentage Returns,NVDA Historical Return (%),1120.0504413619167,1120.0504413619167,0.0,True,PASS
+VAL-007,Historical Percentage Returns,CHK Historical Return (%),-85.12396694214875,-85.12396694214875,0.0,True,PASS
+VAL-008,Daily Volatility,CHK Daily Volatility (%),4.55491608158104,4.55491608158104,0.0,True,PASS
+VAL-009,Daily Volatility,PEP Daily Volatility (%),0.8284348118761544,0.8284348118761546,2.220446049250313e-16,True,PASS
+VAL-010,Annual Return Reconciliation,AMD Annual Return Reconciliation (%),160.253164556962,160.253164556962,0.0,True,PASS
+VAL-011,Annual Return Reconciliation,CHK Annual Return Reconciliation (%),-85.12396694214875,-85.12396694214877,1.4210854715202004e-14,True,PASS
+VAL-012,Annual Return Reconciliation,NVDA Annual Return Reconciliation (%),1120.0504413619167,1120.0504413619167,0.0,True,PASS
+VAL-013,Annual Return Reconciliation,PCLN Annual Return Reconciliation (%),51.70938678586394,51.70938678586394,0.0,True,PASS
+VAL-014,Annual Return Reconciliation,PEP Annual Return Reconciliation (%),46.06577344701584,46.065773447015836,7.105427357601002e-15,True,PASS
+VAL-015,Dashboard Price Movements,Largest Daily Price Increase,124.87999999999988,124.87999999999988,0.0,True,PASS
+VAL-016,Dashboard Price Movements,Largest Daily Price Decrease,-257.28,-257.28,0.0,True,PASS
+VAL-017,Dashboard Returns and Volatility,Highest Daily Return,52.29007633587786,52.29007633587786,0.0,True,PASS
+VAL-018,Dashboard Returns and Volatility,Lowest Daily Return,-33.33333333333333,-33.33333333333333,0.0,True,PASS
+VAL-019,Dashboard Returns and Volatility,Average Daily Return,0.09172755984638066,0.09172755984638066,0.0,True,PASS
+VAL-020,Dashboard Returns and Volatility,Pooled Daily Volatility,3.006064034513905,3.006064034513905,0.0,True,PASS
+VAL-021,Dashboard Returns and Volatility,Positive Return Frequency,50.59665871121718,50.59665871121718,0.0,True,PASS
+VAL-022,Dashboard Trading Volume,Total Trading Volume,77529678865.0,77529678865.0,0.0,True,PASS
+VAL-023,Dashboard Trading Volume,Average Daily Volume,15398148.731876861,15398148.731876861,0.0,True,PASS
+VAL-024,Dashboard Trading Volume,Highest Daily Volume,268336455.0,268336455.0,0.0,True,PASS
+VAL-025,Dashboard Trading Volume,Lowest Positive Daily Volume,159323.0,159323.0,0.0,True,PASS
+VAL-026,Dashboard Trading Volume,Valid Volume Observations,5035.0,5035.0,0.0,True,PASS
+VAL-027,Dashboard Trading Volume,Volume–Signed Return Correlation,0.05166483859138886,0.051664838591388866,6.938893903907228e-18,True,PASS
+VAL-028,Dashboard Trading Volume,Volume–Absolute Return Correlation,0.509772153844974,0.5097721538449739,1.1102230246251565e-16,True,PASS

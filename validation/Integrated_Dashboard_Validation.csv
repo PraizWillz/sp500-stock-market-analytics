@@ -1,0 +1,33 @@
+﻿Scenario,Dashboard Page,Expected Records,Actual Records,Record Count Match,Symbol Count Match,Component Created,Error,Passed
+Full Dataset,Market Overview,497472,497472,True,True,True,,True
+Full Dataset,Stock Price Performance,497472,497472,True,True,True,,True
+Full Dataset,Returns and Volatility,497472,497472,True,True,True,,True
+Full Dataset,Trading Volume Analysis,497472,497472,True,True,True,,True
+Default Five Stocks,Market Overview,5035,5035,True,True,True,,True
+Default Five Stocks,Stock Price Performance,5035,5035,True,True,True,,True
+Default Five Stocks,Returns and Volatility,5035,5035,True,True,True,,True
+Default Five Stocks,Trading Volume Analysis,5035,5035,True,True,True,,True
+Single Stock,Market Overview,1007,1007,True,True,True,,True
+Single Stock,Stock Price Performance,1007,1007,True,True,True,,True
+Single Stock,Returns and Volatility,1007,1007,True,True,True,,True
+Single Stock,Trading Volume Analysis,1007,1007,True,True,True,,True
+NVDA 2017,Market Overview,251,251,True,True,True,,True
+NVDA 2017,Stock Price Performance,251,251,True,True,True,,True
+NVDA 2017,Returns and Volatility,251,251,True,True,True,,True
+NVDA 2017,Trading Volume Analysis,251,251,True,True,True,,True
+Multiple Stocks in 2016,Market Overview,756,756,True,True,True,,True
+Multiple Stocks in 2016,Stock Price Performance,756,756,True,True,True,,True
+Multiple Stocks in 2016,Returns and Volatility,756,756,True,True,True,,True
+Multiple Stocks in 2016,Trading Volume Analysis,756,756,True,True,True,,True
+Single Trading Observation,Market Overview,1,1,True,True,True,,True
+Single Trading Observation,Stock Price Performance,1,1,True,True,True,,True
+Single Trading Observation,Returns and Volatility,1,1,True,True,True,,True
+Single Trading Observation,Trading Volume Analysis,1,1,True,True,True,,True
+Zero Volume Observation,Market Overview,1,1,True,True,True,,True
+Zero Volume Observation,Stock Price Performance,1,1,True,True,True,,True
+Zero Volume Observation,Returns and Volatility,1,1,True,True,True,,True
+Zero Volume Observation,Trading Volume Analysis,1,1,True,True,True,,True
+Unavailable Date Range,Market Overview,0,0,True,True,True,,True
+Unavailable Date Range,Stock Price Performance,0,0,True,True,True,,True
+Unavailable Date Range,Returns and Volatility,0,0,True,True,True,,True
+Unavailable Date Range,Trading Volume Analysis,0,0,True,True,True,,True

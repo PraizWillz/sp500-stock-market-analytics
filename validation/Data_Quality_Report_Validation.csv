@@ -1,0 +1,11 @@
+﻿Validation Check,Passed
+PDF file exists,True
+PDF file is non-empty,True
+PDF is readable,True
+All pages contain text,True
+All required sections present,True
+All 34 quality metrics documented,True
+All 10 quality checks documented,True
+Original record count documented,True
+Valid screened returns documented,True
+Report title present,True

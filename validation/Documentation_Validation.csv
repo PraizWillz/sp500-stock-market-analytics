@@ -1,0 +1,13 @@
+﻿Validation Check,Passed
+README exists,True
+README is non-empty,True
+All 20 README sections present,True
+All local Markdown links valid,True
+Dataset record count documented,True
+All five selected stocks documented,True
+Automated validation totals documented,True
+Manual validation totals documented,True
+Requirements file exists,True
+All 10 dependencies documented,True
+Dependency versions match environment,True
+Python version documented,True

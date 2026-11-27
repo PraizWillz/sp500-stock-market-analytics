@@ -1,0 +1,9 @@
+﻿Validation Area,Validation Scope,Total Checks,Passed Checks,Failed Checks,Evidence Notes,Status,Verification Method
+Market Overview,Browser functionality and presentation,22,22,0,All reported browser checks passed.,PASS,Manual inspection and user confirmation
+Stock Price Performance,"Charts, filters, KPIs and tables",20,20,0,All reported browser checks passed.,PASS,Manual inspection and user confirmation
+Returns and Volatility,"Return metrics, charts and interactivity",22,22,0,All reported browser checks passed.,PASS,Manual inspection and user confirmation
+Trading Volume Analysis,"Volume metrics, charts and correlations",28,28,0,All reported browser checks passed.,PASS,Manual inspection and user confirmation
+Standalone Dashboard,Independent browser functionality,11,11,0,Standalone application tested on port 8051.,PASS,Manual inspection and user confirmation
+KPI Definition Workbook,Visual inspection of worksheets,1,1,0,Workbook visual inspection completed.,PASS,Manual inspection and user confirmation
+Data Quality Assessment Report,PDF visual inspection,6,6,0,All six visual inspection checks passed.,PASS,Manual inspection and user confirmation
+Executive Summary,PDF visual inspection,6,6,0,All six visual inspection checks passed.,PASS,Manual inspection and user confirmation
