@@ -1,0 +1,15 @@
+# S&P 500 Stock Market Analytics
+# Python dependencies
+# Python version: 3.14.6
+
+pandas==3.0.3
+numpy==2.4.6
+plotly==6.7.0
+dash==4.5.1
+openpyxl==3.1.5
+reportlab==5.1.2
+pypdf==7.2.0
+notebook==7.5.7
+ipykernel==6.31.0
+nbformat==5.10.4
+nbclient==0.11.0
